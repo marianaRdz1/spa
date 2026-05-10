@@ -1,0 +1,197 @@
+/*estilos del spa*/
+
+/*generales*/
+/*importacion de tipografia o las tipografias desde google fonts SIEMPRE HAY QUE PONER ESTO AL PRIMCIPIO*/
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300&family=Shadows+Into+Light+Two&display=swap');
+
+*{ /*el * es el selector universal que se va a aplicar a todos los elementos*/
+    margin: 0; 
+}
+body{
+    text-align: center;
+}
+
+h1{
+    /*opacity: 0; le da transparencia al elemento*/
+    /*color: transparent; pone transparente el elemento h1*/
+    display: none; /*hace que el elemnto no ocupe espacio y lo desaparece*/
+}
+
+h2{
+    font-size: 50px;
+    padding: 30px;/*separacion entre los h2 y el elemento que este de bajo*/
+    /*Agremamos las propiedades de la tipografia que nos gusto y la del link que agregamos al principio que estan en google font:*/
+    font-family: "Shadows Into Light Two", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p{
+    padding-bottom: 30px;
+    font-size: 20px;
+    /*Agremamos las propiedades de la tipografia que nos gusto y la del link que agregamos al principio que estan en google font:*/
+    font-family: "Comic Neue", cursive;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/*funciona para tener un desplazamiento suave al seleccionae una seccion en el menu*/
+html{
+    scroll-behavior: smooth;
+}
+
+footer{
+    padding: 30px;
+    color: white;
+    background-color: #A4C314;
+    /*Agremamos las propiedades de la tipografia que nos gusto y la del link que agregamos al principio que estan en google font:*/
+    font-family: "Comic Neue", cursive;
+    font-weight: 300;
+    font-style: normal;
+
+}
+
+/*header*/
+header {
+    background-image: url(../img/dummy-header.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: cover;/*ajusta la imagen respecto a lo ancho del contenedor*/
+    text-align: center;
+}
+
+header img{
+    padding: 140px 0;
+    text-align: center;
+}
+
+/*nav*/
+/*La pseudoclase :hover en CSS se usa para aplicar estilos cuando el usuario pasa el cursor del mouse sobre un elemento.*/
+nav a:hover{
+    background-color:#4C5D05;
+}
+
+nav{
+    background-color: #A4C314;
+    border-bottom: dashed 2px #ffffff38; /*bordes punteados del elemento*/
+    /*Agremamos las propiedades de la tipografia que nos gusto y la del link que agregamos al principio que estan en google font:*/
+    font-family: "Shadows Into Light Two", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav a{
+    padding: 30px 40px; /*ampliar el espacio que tenemos para seleccioner*/
+    display: inline-block; /*para que tenga un area de alto y no solo en linea*/
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase; /*para que todas las letras sean de un solo tipo, es este caso seran todas las letras altas*/
+    
+}
+
+/*quienes somos*/
+.somos{
+    background-color: #A4C314;
+    color: white;
+    padding: 30px;
+}
+
+/*TRATAMIENTOS*/
+.tratamiento{
+    background-color: #4C5D05;
+    color: #ffffff;
+}
+
+.tratamiento img{
+    width: 70px; /*ancho de la imagen*/
+    height: 70px; /*altura de la imagen*/
+    border-radius: 50%; /*redondea las esquinas*/
+    background: white; /*Pone un fondo blanco detrás de la imagen.*/
+    object-fit: contain; /*se ajuste dentro del espacio sin deformarse y sin cortarse*/
+    padding: 8px; /*Agrega espacio interno entre la imagen y el borde del círculo.*/
+
+}
+
+/*TRATAMIENTOS*/
+.tramamientos{
+    background-color: #46c314;
+}
+
+.tipos{
+    display: flex; /*acomodar elementos fácilmente y por defecto los pone de manera horizontal*/
+    justify-content: center;/*centra los elementos orizontalmente*/
+    gap: 40px;/*agrega separacion entre cada uno*/
+    padding: 40px;
+}
+
+.icono{
+    text-align: center; /*centra el texto debajo de la imagen*/
+}
+
+.tipos img{
+    width: 70px;/*Ancho de la imagen.*/
+    height: 70px;/*Alto de la imagen.*/
+    border-radius: 50%;/*redondea los bordes de la imagen*/
+    background: white;/*pone el fondo blanco del circulo*/
+    object-fit: contain;/*hace que la imagen no se deforme y que quede completa dentro del circulo*/
+    padding: 8px; /*agrega espacio interno entre el borde y*/
+}
+
+
+/*tarifas*/
+.tarifas{
+    /*imagen de fondo*/
+    background-image: url(../img/dummy-tarifas.jpg);
+    background-size: cover;/*ajusta la imagen respecto a lo ancho del contenedor*/
+    padding-bottom: 350px;
+    padding-top: 50px;
+}
+
+.tarifas p{
+    /*texto*/
+    color: white;
+    text-align: left;
+    margin-left: 200px;
+}
+
+.tarifas h2{
+    color: white;
+    text-align: left;
+    margin-left: 200px;  
+}
+
+/*boton de contacto*/
+.tarifas button{
+    background-color: transparent; 
+    border: solid 1px white;
+    color: #ffffff;
+    padding: 10px 55px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 200px;
+    display: block; /*le dijiste al botón:“ya no te comportes como texto, compórtate como una caja grande”.Y las cajas sí se pueden mover fácilmente con márgenes.*/
+ /*Agremamos las propiedades de la tipografia que nos gusto y la del link que agregamos al principio que estan en google font:*/
+    font-family: "Comic Neue", cursive;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/*La pseudoclase :hover en CSS se usa para aplicar estilos cuando el usuario pasa el cursor del mouse sobre un elemento.*/
+.tarifas button:hover{
+    background-color: #4C5D05;
+}
+
+/*LOCALIZACION*/
+.localizacion{
+    color: #4C5D05;
+    padding: 30px;
+
+}
+
+
+/*mapa*/
+.mapa img{
+    width: 100%; /*le dice a la imagen: ocupa todo el ancho disponible de tu contenedor.*/
+}
