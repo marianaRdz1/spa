@@ -195,3 +195,26 @@ nav a{
 .mapa img{
     width: 100%; /*le dice a la imagen: ocupa todo el ancho disponible de tu contenedor.*/
 }
+
+/*MEDIA QUERY*/
+/*modulos de css que nos permiten ver el medio en el cual se esta mosantrando el sitio y bajo que condiciones
+para en base a esa comprobacion, aplicar estilos especificos, ejemplo: podrmos saber cuando el sitio se esta 
+presentando en una ventana que mide 768px de ancho etc*/
+/*tiene una estructura condicioneal con operadodes logicos*/
+
+/*dispositivo de tamaño grande*/
+/*@media(max-width: 1200px){ ... }*/
+/*dispositivo de tamaño mediano*/
+/*@media(max-width: 992px){ ... }*/
+
+
+/*dispositivo de tamaño pequeño*/
+
+@media(max-width: 768px){ 
+    /*CUANDO SE ESTE EN ESTE RANGO SE COLOCARA DE ESTA MANERA EL MENU PARA QUE SE VISUALICE BIEN UNO DEBAJO DEL OTRO */
+    nav a{
+        display: block;
+    }
+}
+/*dispositivo de tamaño extra pequeño*/
+/*@media(max-width: 576px){ ... }*/
